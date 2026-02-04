@@ -1,0 +1,10 @@
+--- Insights & Conclusions ---
+
+    1. **Overall Performance**: The average final grade is 10.42 out of 20. Approximately 67.1% of students passed (Grade >= 10).
+    2. **Impact of Study Time**: Students with higher study time (categories 3 and 4) tend to have simpler distributions and slightly higher medians, though the spread varies.
+    3. **Failures**: There is a strong negative relationship between past failures and final grades. Students with 0 failures perform significantly better.
+    4. **Correlations**: 
+       - G1, G2, and G3 are highly correlated, meaning first and second period grades are strong predictors of the final grade.
+       - Failures have a noticeable negative correlation with grades.
+       - Parental education (Medu, Fedu) shows a slight positive correlation with performance.
+    
